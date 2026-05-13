@@ -1,0 +1,7 @@
+source,url,company,title,city,country,modality,sector,salary_raw,experience_raw,degree,languages,technologies,extracted_at,notes
+LinkedIn,https://example.com/job1,Indra,Ingeniero RF,Madrid,España,Híbrido,Radiofrecuencia,"38.000–46.000 €",3 años,Telecomunicaciones,Inglés B2,"5G, RF, Python",2026-03-15,
+InfoJobs,https://example.com/job2,Telefónica,Cloud Networking Engineer,Remoto,España,Remoto,Cloud,"No disponible",2 años,Telecomunicaciones,Inglés C1,"AWS, Networking, Linux",2026-03-15,
+Indeed,https://example.com/job3,Ericsson,Ingeniero 5G,Málaga,España,Presencial,5G,"3000 €/mes",4 años,Telecomunicaciones,Inglés B2,"5G, RAN",2026-03-16,
+LinkedIn,https://example.com/job4,Accenture,Consultor Ciberseguridad,Madrid,España,Híbrido,Ciberseguridad,"45k",5 años,Teleco o Informática,Inglés C1,"SIEM, ISO27001",2026-03-16,
+InfoJobs,https://example.com/job5,Vodafone,Network Operations Engineer,Valencia,España,Híbrido,Redes,"según valía",1 año,Telecomunicaciones,No disponible,"Cisco, Routing",2026-03-17,
+LinkedIn,https://example.com/job1,Indra,Ingeniero RF,Madrid,España,Híbrido,Radiofrecuencia,"38.000–46.000 €",3 años,Telecomunicaciones,Inglés B2,"5G, RF, Python",2026-03-17,Duplicada intencional
